@@ -1,0 +1,13 @@
+# c4p configuration file
+# Location: /etc/c4p/config.yaml
+
+data-dir: /var/lib/c4p
+listen: 127.0.0.1:9877
+freq: 99
+cycle: 10s
+max-disk: 5120
+retention: 7
+log-level: info
+log-dir: /var/log/c4p
+log-max-files: 7
+call-graph: auto
